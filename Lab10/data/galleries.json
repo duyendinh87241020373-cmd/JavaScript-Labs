@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "National Gallery of Art",
+    "city": "Washington, DC",
+    "country": "USA",
+    "category": "Fine Arts"
+  },
+  {
+    "id": 2,
+    "name": "Musée du Louvre",
+    "city": "Paris",
+    "country": "France",
+    "category": "Classical & Renaissance"
+  },
+  {
+    "id": 3,
+    "name": "Uffizi Gallery",
+    "city": "Florence",
+    "country": "Italy",
+    "category": "Renaissance"
+  },
+  {
+    "id": 4,
+    "name": "British Museum",
+    "city": "London",
+    "country": "United Kingdom",
+    "category": "World History"
+  }
+]
